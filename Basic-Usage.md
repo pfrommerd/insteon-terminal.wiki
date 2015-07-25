@@ -12,8 +12,6 @@ to connect to an insteon hub (only tested for "2014" hub), or use
 
 to use a serial port
 
-
-
 ### Reloading python files
 
 If you want to apply changes you've made to python files without restarting the terminal,
