@@ -1,4 +1,4 @@
-*Note: Not at all complete*
+*Note: Not at all complete, see python directory*
 
 | Name                | Description               | Supported Features |
 | ------------------- | ------------------------- | ------------------ |
