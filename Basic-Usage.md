@@ -24,11 +24,12 @@ To automatically connect on startup, see the comments in init.py.example
 
 To define devices, create a new device object in init.py. Here are some example device definitions
 
+    # Define your modem so you can dump the database and such
     modem       = modem2413U("test_modem", "23.9b.65")
     kp          = keypad2487S("office_keypad", "30.0d.9f")
     th          = thermostat2441TH("kitchen_thermostat", "32.f7.2c")
     closetLight = switch2477S("closetLight", "25.65.d6")
-    dimmer 	    = dimmer2477D("dining_room_dinner", "20.ab.26")
+    dimmer 	= dimmer2477D("dining_room_dinner", "20.ab.26")
 
 ### Reloading python files (including init.py)
 
