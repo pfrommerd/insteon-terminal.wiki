@@ -31,6 +31,8 @@ To define devices, create a new device object in init.py. Here are some example 
     closetLight = switch2477S("closetLight", "25.65.d6")
     dimmer 	= dimmer2477D("dining_room_dinner", "20.ab.26")
 
+For a list of supported devices, please see [[Supported Devices|Supported Devices]]
+
 ### Reloading python files (including init.py)
 
 If you want to apply changes you've made to python files (init.py or any files in the python directory) without restarting the terminal, simply type
