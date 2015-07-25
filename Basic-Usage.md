@@ -14,7 +14,6 @@ to use a serial port
 
 ### Reloading python files
 
-If you want to apply changes you've made to python files without restarting the terminal,
-simply type
+If you want to apply changes you've made to python files (init.py or any files in the python directory) without restarting the terminal, simply type
 
     reload
