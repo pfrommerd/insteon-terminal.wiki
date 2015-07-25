@@ -12,7 +12,21 @@ to connect to an insteon hub (only tested for "2014" hub), or use
 
 to use a serial port
 
-### Reloading python files
+## Using init.py
+
+init.py is a custom initialization file that is run/imported on startup. Here you can define custom functions, devices, and automatically run stuff on startup.
+
+### Automatically connecting on startup
+
+To automatically connect on startup, see the comments in 
+
+    init.py.example
+
+### Defining devices
+
+
+
+### Reloading python files (including init.py)
 
 If you want to apply changes you've made to python files (init.py or any files in the python directory) without restarting the terminal, simply type
 
