@@ -4,11 +4,10 @@ To run the terminal, type:
 
 or run
 
+    ant jar
     ./insteon-terminal [-nw]
 
-after running
-
-    ant jar
+[Note: you will have to run ant jar for every time you pull/update the terminal]
 
 then, once the terminal has started up, use either 
 
