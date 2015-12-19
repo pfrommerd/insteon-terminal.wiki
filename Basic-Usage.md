@@ -1,3 +1,5 @@
+### Running
+
 To run the terminal, type:
 
     ant run
@@ -7,7 +9,9 @@ or run
     ant jar
     ./insteon-terminal [-nw]
 
-[Note: you will have to run ant jar for every time you pull/update the terminal]
+Note: you will have to run ant jar for every time you pull/update the terminal
+
+### Basic usage
 
 then, once the terminal has started up, use either 
 
