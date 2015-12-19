@@ -20,7 +20,12 @@
 5) See if it compiles:
 
     ant compile
+    ant jar
 
-6) Start the terminal:
+6) Start the terminal with:
 
     ant run
+
+or
+
+    ./insteon-terminal [-nw]
