@@ -29,3 +29,5 @@
 or
 
     ./insteon-terminal [-nw]
+
+Note that if you use ./insteon-terminal, you'll have to run ant jar again after pulling/updating
