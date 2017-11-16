@@ -4,7 +4,7 @@ A simple way to use insteon-terminal without installing dependencies on your sys
 Create the Dockerfile
 
     FROM ubuntu:14.04
-    MAINTAINER Jim Shank <jshank@theshanks.net>
+    MAINTAINER Jim Shank <email@example.com>
 
     RUN set -x && apt-get update
     RUN set -x && DEBIAN_FRONTEND=noninteractive apt-get install -y \
