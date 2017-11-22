@@ -1,8 +1,8 @@
 ### Ubuntu (Tested on 14.04)
 
-1) install ant, java jdk, and the java rxtx library:
+1) install ant, java jdk:
 
-    sudo apt-get install ant default-jdk librxtx-java
+    sudo apt-get install ant default-jdk
 
 2) clone the repository:
 
