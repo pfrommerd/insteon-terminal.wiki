@@ -8,7 +8,7 @@ A simple way to use insteon-terminal without installing dependencies on your sys
 
     RUN set -x && apt-get update
     RUN set -x && DEBIAN_FRONTEND=noninteractive apt-get install -y \
-        git ant default-jdk librxtx-java \
+        git ant default-jdk \
         && rm -rf /var/lib/apt/lists/*
     RUN git clone https://github.com/vastsuperking/insteon-terminal.git
 
